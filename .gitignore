@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Build outputs
+dist/
+client/dist/
+client/src/components/*.jsx
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# SQLite database
+*.db
+
+# Electron
+electron-builder.yml
+
+# IDE
+.vscode/
+.idea/
+
+# Temp
+*.tmp
